@@ -1,0 +1,80 @@
+# Group Project Progress Report
+
+## Project Goal
+Our group aims to analyze the Online Car Sales Marketplace dataset. This project supports our course objectives of gaining first hand data-driven project experience, learning collaborative development, version control with GitHub, and applying EDA analysis (or other scientific analysis techniques) using technologies  such as Python, R, or Tableau.
+
+## Project Stages and Progress
+Below are the planned stages of our project, with current status and completion targets. Updates are tracked weekly.
+
+| Stage              | Description                                      | Status         | Target Date  | Notes                  |
+|--------------------|--------------------------------------------------|----------------|--------------|------------------------|
+| Planning           | Define scope, assign roles, set timeline         | Completed      | March 10th   |                        |
+| preparation        | clean dataset, assign questions, repo creation   | In Progress    | March 20th   |                        |
+| x                  | x                                                | Not Started    | March 27th   |                        |
+| x                  | x                                                | Not Started    | April 3rd    |                        |
+| x                  | x                                                | Not Started    | April 10th   |                        |
+| Final Submission   | Polish, deliver presentation                     | Not Started    | April 17th   |                        |
+
+## Weekly Progress Updates
+### Week of March 10-16, 2025
+
+#### Overall Group Progress
+- Set up GitHub repo, began cleaning dataset, role assignment
+- 
+
+#### Member 1: Nicholas V. 
+- Initialized GitHub repo and set up structure
+- Researched privacy-focused collaboration tools (e.g., Markdown vs. Google Docs)
+- Proposed this progress report template
+
+#### Member 2: Justin S.
+- 
+- 
+- 
+
+#### Member 3: Candie F.
+- 
+- 
+- 
+
+#### Member 4: Alfred C.
+- 
+- 
+- 
+
+#### Member 5: Andrew T.
+- 
+- 
+- 
+
+---
+
+### Week of March 17-23, 2025
+#### Overall Group Progress
+- 
+- 
+
+#### Member 1: [Your Name]
+- [Your next week’s updates]
+- [Tasks]
+- [Notes]
+
+#### Member 2: [Name]
+- [Their updates]
+- [Tasks]
+- [Notes]
+
+#### Member 3: [Name]
+- [Their updates]
+- [Tasks]
+- [Notes]
+
+#### Member 4: [Name]
+- [Their updates]
+- [Tasks]
+- [Notes]
+
+#### Member 5: [Name]
+- [Their updates]
+- [Tasks]
+- [Notes]
