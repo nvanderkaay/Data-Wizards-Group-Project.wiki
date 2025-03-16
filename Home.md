@@ -28,7 +28,7 @@ Below are the planned stages of our project, with current status and completion 
 - Proposed this progress report template
 
 #### Member 2: Justin S.
-- 
+- created repo folder and tested it out by adding a txt.file
 - 
 - 
 
