@@ -24,7 +24,7 @@ Below are the planned stages of our project, with current status and completion 
 
 #### Member 1: Nicholas V. 
 - Initialized GitHub repo and set up structure
-- Researched privacy-focused collaboration tools (e.g., Markdown vs. Google Docs)
+- Researched privacy-focused collaboration tools (e.g., Markdown vs. Google Docs vs. GitHub Wiki)
 - Proposed this progress report template
 
 #### Member 2: Justin S.
