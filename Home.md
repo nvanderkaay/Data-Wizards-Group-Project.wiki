@@ -28,8 +28,9 @@ Below are the planned stages of our project, with current status and completion 
 - Proposed this progress report template
 
 #### Member 2: Justin S.
-- created repo folder and tested it out by adding a txt.file
-- 
+- Created repo folder and tested it out by adding a txt.file
+- 3/19/2025 : Uploaded a Jupyter Notebook containing all the data. I haven’t made many changes yet, but I wanted to review the data and look for any  
+  patterns or inconsistencies.
 - 
 
 #### Member 3: Candie F.
