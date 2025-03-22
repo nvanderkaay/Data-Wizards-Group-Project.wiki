@@ -32,6 +32,7 @@ Below are the planned stages of our project, with current status and completion 
 - 3/19/2025 : Uploaded a Jupyter Notebook containing all the data. I haven’t made many changes yet, but I wanted to review the data and look for any  
   patterns or inconsistencies.
 - 3/20/2025 : Went in on the Jupyer Notebook workspace and scanned over the data and added a little summary of what I'm learning so far about the data set
+
 -3/21/2025 : Made some mistakes and trying to solve them right now. Prof. Norman, if you reading this I sent you an email, let me know if you have seen it already
 
 #### Member 3: Candie F.
