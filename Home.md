@@ -57,10 +57,10 @@ Below are the planned stages of our project, with current status and completion 
 - 
 - 
 
-#### Member 1: [Your Name]
-- [Your next week’s updates]
-- [Tasks]
-- [Notes]
+#### Member 1: Nicholas V.
+- Reviewing the data for inaccuracies, encoding errors, and duplicates.
+- Determining what data points are relevant for my questions and ignoring those that aren't.
+- Pushed my branch to the repo. 
 
 #### Member 2: Justin Shay
 - [Their updates]: Looked over the data and cleaned it up a bit. Wrote a summary of my findings
