@@ -63,8 +63,8 @@ Below are the planned stages of our project, with current status and completion 
 - [Notes]
 
 #### Member 2: Justin Shay
-- Looked over the data and cleaned it up a bit 
-- [Tasks]:
+- [Their updates]: Looked over the data and cleaned it up a bit. Wrote a summary of my findings
+- [Tasks]: Observe/clean the data and write short summary
 - [Notes]
 
 #### Member 3: [Name]
