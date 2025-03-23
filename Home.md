@@ -64,8 +64,8 @@ Below are the planned stages of our project, with current status and completion 
 
 #### Member 2: Justin Shay
 - [Their updates]: Looked over the data and cleaned it up a bit. Wrote a summary of my findings
-- [Tasks]: Observe/clean the data and write short summary
-- [Notes]
+- [Tasks]: clean dataset and repo creation 
+- [Notes]: There a lot of data to be explored and there are things I haven't looked at thoroughly yet but I'm planning to do some more testing
 
 #### Member 3: [Name]
 - [Their updates]
