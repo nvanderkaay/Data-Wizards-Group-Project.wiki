@@ -62,9 +62,9 @@ Below are the planned stages of our project, with current status and completion 
 - [Tasks]
 - [Notes]
 
-#### Member 2: [Name]
-- [Their updates]
-- [Tasks]
+#### Member 2: Justin Shay
+- Looked over the data and cleaned it up a bit 
+- [Tasks]:
 - [Notes]
 
 #### Member 3: [Name]
